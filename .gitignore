@@ -1,0 +1,8 @@
+env/
+__pycache__/
+*.pyc
+main.build/
+main.dist/
+main.onefile-build/
+*.exe
+.DS_Store

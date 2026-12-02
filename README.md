@@ -38,6 +38,10 @@ python test.py
 python setup.py build
 ```
 
+## license
+
+MIT, see [`LICENSE`](LICENSE). use it, change it, share it.
+
 ## author
 
 [@xaocaf](https://xaocaf.github.io)

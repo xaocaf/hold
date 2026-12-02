@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 312 312" width="256" height="256" role="img" aria-label="hold" color="#fff">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 64 384 384" width="256" height="256" role="img" aria-label="hold" color="#fff">
   <title>hold</title>
-  <path d="M136 150 V240 a120 120 0 0 0 240 0 V150" fill="none" stroke="currentColor" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
-  <defs>
-    <mask id="hold-k">
-      <rect x="0" y="0" width="512" height="512" fill="#fff"/>
-      <circle cx="256" cy="238" r="11" fill="#000"/>
-      <path d="M251 244 H261 L265 262 H247 Z" fill="#000"/>
-    </mask>
-  </defs>
-  <g fill="currentColor" mask="url(#hold-k)">
-    <rect x="196" y="190" width="50" height="30" rx="10"/>
-    <rect x="196" y="206" width="120" height="78" rx="14"/>
+  <g fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M176 96V416"/>
+    <path d="M176 260a80 80 0 0 1 160 0V416"/>
   </g>
-</svg>
+  <circle cx="256" cy="340" r="28" fill="currentColor"/></svg>
